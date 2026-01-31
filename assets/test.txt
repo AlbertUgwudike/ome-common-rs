@@ -1,0 +1,3 @@
+this is an example file
+Here is another - line in the example file
+Im adding this line; and have incorrectly inserted a semi-colon.
